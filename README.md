@@ -126,3 +126,13 @@ Ao criar telas de mock, testes de cadastro ou seeds de banco de dados, utilize a
 - Endpoint: GET https://ponte.ozpro.com.br/api/gerar-pessoa?qtd=5&uf=SP
 Retorne os dados mockados diretamente da resposta JSON.
 ```
+
+## Testes
+
+```bash
+npm test
+```
+
+## Licença
+
+Proprietária — todos os direitos reservados. Consulte o arquivo `LICENSE`.
