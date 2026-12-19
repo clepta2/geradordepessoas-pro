@@ -8,6 +8,8 @@
 [![Latency](https://img.shields.io/badge/Latência-<5ms-cyan.svg)](#)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietária%20%2F%20Portal%20de%20APIs-red.svg)](LICENSE)
 
+> ⚠️ **Aviso: dados 100% fictícios.** Tudo o que esta API gera — nomes, documentos, endereços, telefones, e-mails e dados bancários — é inventado, só para teste e desenvolvimento. Qualquer semelhança com uma pessoa ou dado real é coincidência. É proibido usar os dados gerados para fraude, para fazer cadastro em nome de outra pessoa ou para se passar por alguém. Quem usar responde pelo uso que fizer.
+
 ---
 
 ## ⚡ O que é o GeradorDePessoas Pro?
